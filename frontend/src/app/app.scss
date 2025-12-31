@@ -1,0 +1,29 @@
+// App component styles - Dark Theme
+mat-toolbar {
+  background-color: var(--surface-bg) !important;
+  color: var(--text-primary) !important;
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 2px 4px var(--shadow);
+}
+
+mat-toolbar span {
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+
+main {
+  min-height: calc(100vh - 64px); // Assuming toolbar height
+  background-color: var(--primary-bg);
+  padding: 2rem 0;
+}
+
+// Responsive
+@media (max-width: 768px) {
+  main {
+    padding: 1rem 0;
+  }
+
+  mat-toolbar span {
+    font-size: 1.1rem;
+  }
+}

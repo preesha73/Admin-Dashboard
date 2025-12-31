@@ -1,0 +1,13 @@
+<div class="dashboard-header">
+  <div>
+    <h2>Dashboard</h2>
+    <p class="welcome-message">Welcome, {{user?.name}}</p>
+  </div>
+  <div class="action-buttons">
+    <button mat-raised-button (click)="logout()">Logout</button>
+    <button mat-raised-button *ngIf="user?.role === 'admin'" (click)="goToAdmin()">Admin Panel</button>
+  </div>
+</div>
+<div class="charts-section">
+  <app-charts [analytics]="analytics"></app-charts>
+</div>

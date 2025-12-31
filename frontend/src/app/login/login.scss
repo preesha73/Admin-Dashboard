@@ -1,0 +1,89 @@
+// Login component styles - Dark Theme
+mat-card {
+  background-color: var(--card-bg);
+  color: var(--text-primary);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 6px var(--shadow);
+  padding: 2rem;
+  max-width: 400px;
+  margin: 2rem auto;
+  overflow: hidden; // Hide scrollbars
+}
+
+mat-tab-group {
+  --mdc-tab-indicator-active-indicator-color: var(--accent);
+  --mdc-secondary-navigation-tab-container-height: 48px;
+  overflow: hidden; // Hide scrollbars
+}
+
+mat-tab-body {
+  overflow: hidden; // Hide scrollbars
+}
+
+mat-tab-group {
+  --mdc-tab-indicator-active-indicator-color: var(--accent);
+  --mdc-secondary-navigation-tab-container-height: 48px;
+}
+
+mat-tab {
+  color: var(--text-secondary);
+}
+
+mat-tab.mdc-tab--active {
+  color: var(--accent);
+}
+
+mat-form-field {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+mat-form-field.mat-mdc-form-field {
+  --mdc-filled-text-field-container-color: var(--surface-bg);
+  --mdc-filled-text-field-focus-active-indicator-color: var(--accent);
+  --mdc-filled-text-field-hover-active-indicator-color: var(--accent);
+  --mdc-filled-text-field-active-indicator-color: var(--accent);
+  --mdc-filled-text-field-label-text-color: var(--text-secondary);
+  --mdc-filled-text-field-focus-label-text-color: var(--accent);
+  --mdc-filled-text-field-input-text-color: var(--text-primary);
+}
+
+mat-form-field.mat-mdc-form-field .mat-mdc-input-element {
+  color: var(--text-primary);
+}
+
+button[mat-raised-button] {
+  background-color: var(--accent);
+  color: white;
+  border-radius: var(--radius);
+  padding: 0.75rem 2rem;
+  font-weight: 600;
+  transition: var(--transition);
+  width: 100%;
+  margin-top: 1rem;
+}
+
+button[mat-raised-button]:hover:not(:disabled) {
+  background-color: #2563eb; /* Slightly darker blue */
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px var(--shadow);
+}
+
+button[mat-raised-button]:disabled {
+  background-color: var(--border);
+  color: var(--text-secondary);
+}
+
+p {
+  color: #ef4444; // Error red
+  text-align: center;
+  margin-top: 1rem;
+}
+
+// Responsive
+@media (max-width: 480px) {
+  mat-card {
+    padding: 1rem;
+    margin: 1rem;
+  }
+}

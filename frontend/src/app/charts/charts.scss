@@ -1,0 +1,31 @@
+// Charts component styles - Dark Theme
+:host {
+  display: block;
+  width: 100%;
+  height: 400px;
+}
+
+canvas {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  background-color: var(--surface-bg);
+  box-shadow: 0 2px 4px var(--shadow);
+  border: none; // Remove any borders
+}
+
+// Hide Chart.js grid lines and borders
+:host ::ng-deep .chartjs-render-monitor {
+  border: none !important;
+}
+
+:host ::ng-deep .chartjs-size-monitor {
+  border: none !important;
+}
+
+// Responsive
+@media (max-width: 768px) {
+  :host {
+    height: 300px;
+  }
+}

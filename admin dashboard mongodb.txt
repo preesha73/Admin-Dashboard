@@ -1,0 +1,3 @@
+admin dashboard mongodb
+username - ptpk2810_db_user
+pswd - 2nERAeydEAcOtubK
