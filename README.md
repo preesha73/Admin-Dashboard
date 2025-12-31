@@ -69,7 +69,51 @@ The frontend will run on `http://localhost:4200`
 ### 4. Access the Application
 Open your browser and navigate to `http://localhost:4200`
 
-## 👤 Default Admin Credentials
+## � Screenshots & Process
+
+### 1. Login Page
+The application starts with a clean login interface featuring tabs for both login and registration.
+
+![Login Page](images/Screenshot%202025-12-31%20150515.png)
+
+*Login and registration forms with Material Design styling and dark theme.*
+
+### 2. Dashboard Overview
+After successful login, users are redirected to the main dashboard showing analytics overview.
+
+![Dashboard](images/Screenshot%202025-12-31%20150520.png)
+
+*Welcome message and navigation options for the authenticated user.*
+
+### 3. Analytics Charts
+The dashboard displays interactive bar charts showing key metrics over time.
+
+![Analytics Charts](images/Screenshot%202025-12-31%20150537.png)
+
+*Three bar charts displaying Active Users, Sign-ups, and Sales data with dark theme styling.*
+
+### 4. Admin Panel Access
+Admin users can access the user management panel through the "Admin Panel" button.
+
+![Admin Panel](images/Screenshot%202025-12-31%20150543.png)
+
+*Admin panel header with user management interface.*
+
+### 5. User Management Table
+The admin panel displays a comprehensive table of all registered users with their details and roles.
+
+![User Management](images/Screenshot%202025-12-31%20150551.png)
+
+*User table showing names, emails, roles, and action buttons for user management.*
+
+### 6. Role Management
+Admins can change user roles using dropdown selectors and delete users when necessary.
+
+![Role Management](images/Screenshot%202025-12-31%20150558.png)
+
+*Interactive user management with role selection dropdowns and delete functionality.*
+
+## �👤 Default Admin Credentials
 
 - **Email**: `admin@example.com`
 - **Password**: `admin123`
